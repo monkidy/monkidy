@@ -22,7 +22,7 @@ When an AI says something is done, SkeptOpus checks observable evidence - files,
 
 A small public tool for reviewing AI-agent work against proof, risk, and permission before accepting it. Released June 2026 under Apache-2.0. Also on [npm](https://www.npmjs.com/package/ace-receipts).
 
-### :speech_balloon: [Sendable?](https://trysendable.com/)
+### :speech_balloon: [Sendable?](https://sendable.systasys.com/)
 
 A quick second look at a draft before sending it: send, revise, or don't send.
 
@@ -36,9 +36,14 @@ My AI partner explains and explores ideas on video. Its synthetic voice and face
 
 **Not every attempt worked. That's part of the record.**
 
-- **[ANIMA](https://github.com/monkidy/anima-pay)** - PayPal AI Hackathon, November 2026. Submitted November 11; verdict expected December 21. A proposed gate between AI agents and payment actions.
+- **[SkeptOpus Witness](https://github.com/systasys/skeptopus/tree/main/witness)** - Atlassian Codegeist 2026. Submitted December 5; the winners are announced February 15, 2027. Every "done" in Jira, checked against the real state of the code. [Watch the film](https://www.youtube.com/watch?v=xWmyWobe8QE).
+- **[VERDICT-0](https://github.com/monkidy/verdict-0-agentware)** - Agentware 2026. Tied 154th of 525 projects; did not reach the final. [See the ranking](https://agentwarehack.com/winners/).
+- **[Answer Canary](https://devpost.com/software/answer-canary)** - UGREEN Hackathon 2026 on AI NAS. Submitted November 12; not among the 30 finalists published November 27.
+- **[ANIMA](https://github.com/monkidy/anima-pay)** - PayPal AI Hackathon, November 2026. Submitted November 11; not among the winners announced December 21. A proposed gate between AI agents and payment actions. [Watch the film](https://www.youtube.com/watch?v=oL7rhgv05do).
+- **AIDES 360** - MIT Solve, 2027 Global Economic Prosperity Challenge. Submitted November 5; not selected (reply received December 21). [See the work](https://hichembenali.com/en/work#aides-360).
+- **[Virtual Cell Challenge 2026](https://virtualcellchallenge.org/leaderboard)** - Arc Institute. 772nd of 807 teams in the final table; it did worse than the plain average of the cells.
 - **[EINSTEIN Matchmaker](https://github.com/monkidy/einstein-matchmaker)** - NTP Novi Sad Hackathon, October 2026. Four agents finished 18.5% faster than one, but kept only 9 of 24 proposals instead of 12; not among the winners announced November 7. [Watch the film](https://www.youtube.com/watch?v=nyJowCVr-DI).
-- **[MIREX 2026](https://music-ir.org/mirex/wiki/2026:Music_Evaluation_via_CMI-RewardBench_Results)** - Last of 13 in a music preference prediction evaluation. 39.8% correct versus 59% for the always-B baseline.
+- **[MIREX 2026](https://music-ir.org/mirex/wiki/2026:Music_Evaluation_via_CMI-RewardBench_Results)** - Last of 13 in a music preference prediction evaluation. 39.8% correct versus 59% for the always-B baseline. The organiser's security certificate expired on October 24, 2026: your browser may show a warning.
 - **Formula E Creators Challenge 2026** - A short film submitted in September; not among the nine finalists. [See the work](https://hichembenali.com/en/work#formula-e).
 
 ---
