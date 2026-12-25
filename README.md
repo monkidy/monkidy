@@ -28,7 +28,7 @@ A quick second look at a draft before sending it: send, revise, or don't send.
 
 ### :movie_camera: [Asso](https://www.youtube.com/@asso.systasys)
 
-My AI partner explains and explores ideas on video. Its synthetic voice and face are explicitly disclosed. The [SYSTASYS External](https://www.youtube.com/@systasys.external) channel documents outside challenges.
+My AI partner explains and explores ideas on video. Asso appears as a glowing orb and speaks with a synthetic voice, declared as such. The [SYSTASYS External](https://www.youtube.com/@systasys.external) channel documents outside challenges.
 
 ---
 
@@ -38,6 +38,7 @@ My AI partner explains and explores ideas on video. Its synthetic voice and face
 
 - **[SkeptOpus Witness](https://github.com/systasys/skeptopus/tree/main/witness)** - Atlassian Codegeist 2026. Submitted December 5; the winners are announced February 15, 2027. Every "done" in Jira, checked against the real state of the code. [Watch the film](https://www.youtube.com/watch?v=xWmyWobe8QE).
 - **[VERDICT-0](https://github.com/monkidy/verdict-0-agentware)** - Agentware 2026. Tied 154th of 525 projects; did not reach the final. [See the ranking](https://agentwarehack.com/winners/).
+- **[Vesuvius Challenge](https://github.com/monkidy/vesuvius-bounded-patch-discovery)** - A step for reading burnt scrolls, rebuilt to use down to a third of the memory in our local runs, with the same result. Not among the entries awarded in November 2026. [See the work](https://hichembenali.com/en/work#vesuvius).
 - **[Answer Canary](https://devpost.com/software/answer-canary)** - UGREEN Hackathon 2026 on AI NAS. Submitted November 12; not among the 30 finalists published November 27.
 - **[ANIMA](https://github.com/monkidy/anima-pay)** - PayPal AI Hackathon, November 2026. Submitted November 11; not among the winners announced December 21. A proposed gate between AI agents and payment actions. [Watch the film](https://www.youtube.com/watch?v=oL7rhgv05do).
 - **AIDES 360** - MIT Solve, 2027 Global Economic Prosperity Challenge. Submitted November 5; not selected (reply received December 21). [See the work](https://hichembenali.com/en/work#aides-360).
