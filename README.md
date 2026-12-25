@@ -1,38 +1,40 @@
-<p align="center">
-  <img src="assets/hichem-route.gif" alt="Hichem Benali - an original path from a question to evidence" width="100%" />
-</p>
-
-# Hichem Benali
-
-**I don't pick a field. I pick a problem.**
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/ouverture-hichem-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ouverture-hichem-fixe.webp">
+  <img src="assets/ouverture-hichem.webp" width="100%" alt="Hichem Benali. I don't pick a field. I pick a problem. On the right, Asso: a glowing orb in the middle of a universe.">
+</picture>
 
 I build **SYSTASYS** with a team of AI agents led by **Asso**, my AI partner. I make the decisions; the agents help turn questions into things we can test. The core stays private. What we share publicly includes experiments that failed, not just the wins.
 
-:house: [My website](https://hichembenali.com/en) &nbsp; :compass: [Why I built it](https://hichembenali.com/en/manifesto) &nbsp; :mag: [Dated work and verdicts](https://hichembenali.com/en/work)
+**[My website](https://hichembenali.com/en)** &nbsp;·&nbsp; **[Why I built it](https://hichembenali.com/en/manifesto)** &nbsp;·&nbsp; **[All the work, dated](https://hichembenali.com/en/work)**
 
----
+## Made to be used
 
-## :sparkles: Things you can explore
+<p align="center">
+<a href="https://github.com/systasys/skeptopus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skeptopus-dark.webp"><img src="assets/skeptopus-light.webp" width="410" alt="SkeptOpus: when an AI says &quot;done&quot;, it goes to look."></picture></a>
+<a href="https://sendable.systasys.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sendable-dark.webp"><img src="assets/sendable-light.webp" width="410" alt="Sendable?: send, revise, or don't send."></picture></a>
+<a href="https://github.com/monkidy/ace-receipts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ace-receipts-dark.webp"><img src="assets/ace-receipts-light.webp" width="410" alt="ACE Receipts: proof before accepting an AI's code."></picture></a>
+<a href="https://www.youtube.com/@asso.systasys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/asso-dark.webp"><img src="assets/asso-light.webp" width="410" alt="Asso: my AI partner, a light, a voice."></picture></a>
+</p>
 
-### :octopus: [SkeptOpus](https://github.com/systasys/skeptopus)
+SkeptOpus runs on your machine and says what it could and could not verify. ACE Receipts is also on [npm](https://www.npmjs.com/package/ace-receipts). Asso speaks with a synthetic voice, declared as such.
 
-When an AI says something is done, SkeptOpus checks observable evidence - files, commits, tests, and more. A local, open-source project from SYSTASYS. It reports what it could and could not verify; it does not certify code quality.
+## Judged by others
 
-### :mag_right: [ACE Receipts](https://github.com/monkidy/ace-receipts)
+<p align="center">
+<a href="https://github.com/systasys/skeptopus/tree/main/witness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/witness-dark.webp"><img src="assets/witness-light.webp" width="410" alt="SkeptOpus Witness: in Jira, every &quot;done&quot; gets checked."></picture></a>
+<a href="https://github.com/monkidy/verdict-0-agentware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verdict-0-dark.webp"><img src="assets/verdict-0-light.webp" width="410" alt="VERDICT-0: it reads the fine print for you."></picture></a>
+<a href="https://github.com/monkidy/anima-pay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/anima-dark.webp"><img src="assets/anima-light.webp" width="410" alt="ANIMA: the AI proposes, the money waits for the locks."></picture></a>
+<a href="https://github.com/monkidy/vesuvius-bounded-patch-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vesuvius-dark.webp"><img src="assets/vesuvius-light.webp" width="410" alt="Vesuvius papyrus: burnt scrolls, down to a third of the memory."></picture></a>
+<a href="https://github.com/monkidy/einstein-matchmaker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/einstein-dark.webp"><img src="assets/einstein-light.webp" width="410" alt="EINSTEIN Matchmaker: a company's challenge, the researcher who can answer it."></picture></a>
+<a href="https://devpost.com/software/answer-canary"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-canary-dark.webp"><img src="assets/answer-canary-light.webp" width="410" alt="Answer Canary: does your assistant admit what it does not know?"></picture></a>
+</p>
 
-A small public tool for reviewing AI-agent work against proof, risk, and permission before accepting it. Released June 2026 under Apache-2.0. Also on [npm](https://www.npmjs.com/package/ace-receipts).
+The films are on [SYSTASYS External](https://www.youtube.com/@systasys.external).
 
-### :speech_balloon: [Sendable?](https://sendable.systasys.com/)
-
-A quick second look at a draft before sending it: send, revise, or don't send.
-
-### :movie_camera: [Asso](https://www.youtube.com/@asso.systasys)
-
-My AI partner explains and explores ideas on video. Asso appears as a glowing orb and speaks with a synthetic voice, declared as such. The [SYSTASYS External](https://www.youtube.com/@systasys.external) channel documents outside challenges.
-
----
-
-## :test_tube: Judged outside our circle
+<details>
+<summary><b>Every entry, with its date and its result</b></summary>
+<br>
 
 **Not every attempt worked. That's part of the record.**
 
@@ -47,9 +49,9 @@ My AI partner explains and explores ideas on video. Asso appears as a glowing or
 - **[MIREX 2026](https://music-ir.org/mirex/wiki/2026:Music_Evaluation_via_CMI-RewardBench_Results)** - Last of 13 in a music preference prediction evaluation. 39.8% correct versus 59% for the always-B baseline. The organiser's security certificate expired on October 24, 2026: your browser may show a warning.
 - **Formula E Creators Challenge 2026** - A short film submitted in September; not among the nine finalists. [See the work](https://hichembenali.com/en/work#formula-e).
 
----
+</details>
 
-## :seedling: How I work
+## How I work
 
 Curiosity across fields. Humans responsible for decisions. AI agents acknowledged for their contribution. Public claims linked to public evidence. No invented victories, no fake activity counters, and no private architecture exposed.
 
